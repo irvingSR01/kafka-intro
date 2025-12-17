@@ -16,7 +16,7 @@ The first thing we need to do is create a topic, this can be generated executing
 docker exec -it intro-kafka /opt/kafka/bin/kafka-topics.sh --create --topic my-events --bootstrap-server localhost:9092
 ```
 
-## Producer shell
+## Producer/pub shell
 Running this command, shell will be a producer shell where events can be __publish__.
 
 ```bash
